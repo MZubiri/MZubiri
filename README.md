@@ -39,5 +39,5 @@ Aquí algunas de las tecnologías con las que trabajo:
 
 ### 📬 Conéctate Conmigo
 
-*   💼 [LinkedIn](https://www.linkedin.com/) *(¡Puedes editar este enlace para poner tu perfil!)*
+*   💼 [LinkedIn](https://www.linkedin.com/in/carlosmolinamxpe/)
 *   🌐 [Mi Portafolio Web](https://github.com/MZubiri/portafolio_carlosMolina)
